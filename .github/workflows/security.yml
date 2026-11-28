@@ -40,5 +40,7 @@ jobs:
         run: |
           npm run seed             # or whatever seeds your test database
           npx jest tests/security
-
+          
+      - name: SCA
+        run: npm audit --audit-level=high
         
