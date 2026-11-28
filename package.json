@@ -7,7 +7,7 @@
   "scripts": {
     "seed": "node seed.js",
     "start": "node server.js",
-    "test": "echo \"Tests Passed\""
+    "test": "jest"
   },
   "dependencies": {
     "better-sqlite3": "^13.0.3",
@@ -15,5 +15,8 @@
     "ejs": "^3.1.10",
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
   }
 }
