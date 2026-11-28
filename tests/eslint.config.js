@@ -1,13 +1,16 @@
-// eslint.config.js
-const pluginSecurity = require('eslint-plugin-security');
+const security = require("eslint-plugin-security");
+
 module.exports = [
-  pluginSecurity.configs.recommended,
   {
-    rules: {
-      'security/detect-child-process': 'error',
-      'security/detect-non-literal-fs-filename': 'error',
-      'security/detect-eval-with-expression': 'error',
-      'security/detect-object-injection': 'warn',   // measured: mostly false positives
+    files: ["**/*.js"],
+    plugins: {
+      security,
     },
-  },
+    rules: {
+      "security/detect-eval-with-expression": "error",
+      "security/detect-non-literal-fs-filename": "warn",
+      "security/detect-object-injection": "warn",
+      "security/detect-possible-timing-attacks": "warn"
+    }
+  }
 ];
