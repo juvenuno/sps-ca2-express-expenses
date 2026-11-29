@@ -79,7 +79,7 @@ app.get('/claim/:id', (req, res) => {
   if (!u) return res.redirect('/login');
 
   const row = db.prepare('SELECT * FROM claims WHERE id = ?').get(req.params.id);
-  //if (!row || (u.role !== 'admin' && row.user_id !== u.uid)) {
+  if (!row || (u.role !== 'admin' && row.user_id !== u.uid)) {
     return res.status(404).send('Not found');
   }
   res.render('claim', { c: row, user: u });
