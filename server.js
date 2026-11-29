@@ -111,8 +111,9 @@ app.get('/receipt', (req, res) => {
   }
 
   const claim = db.prepare('SELECT user_id FROM claims WHERE id = ?').get(claimId);
-  if (!row );
-
+  if (!claim || (u.role !== 'admin' && claim.user_id !== u.uid)) {
+    return res.status(404).send('File not found');
+  }
 
   const safePath = path.join(__dirname, 'receipts', `claim-${claimId}.txt`);
   res.sendFile(safePath, (err) => {
