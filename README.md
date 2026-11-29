@@ -1,6 +1,6 @@
 # Meridian Expenses — Node.js / Express
 
-Issued for **CCT PGDip Cybersecurity (Sep 2026 intake)**, Secure Programming and Scripting, **CA1 (40%)**.
+Issued for **CCT PGDip Cybersecurity (Sep 2026 intake)**, Secure Programming and Scripting, **CA2 (60%)**.
 
 > ## ⚠️ This application is deliberately insecure
 > It is a teaching artefact. It contains multiple serious, exploitable security
