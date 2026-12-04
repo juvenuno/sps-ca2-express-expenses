@@ -3,7 +3,7 @@ const app = require('../server');
 
 describe('Business Rule Validation', () => {
 
-  test('claim amount should not be negative', async () => {
+  test('Negative claim values are rejected', async () => {
 
     const response = await request(app)
       .post('/claim/new')
@@ -13,7 +13,7 @@ describe('Business Rule Validation', () => {
         note: 'Negative expense'
       });
 
-    expect(response.status).not.toBe(200);
+    expect(response.status).toBe(400);
 
   });
 
