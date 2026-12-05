@@ -13,7 +13,7 @@ describe('Business Rule Validation', () => {
         note: 'Negative expense'
       });
 
-    expect(response.status).toBe(200);
+    expect(response.status).toBe(400);
 
   });
 
